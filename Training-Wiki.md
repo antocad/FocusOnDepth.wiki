@@ -32,8 +32,45 @@ Our config file is divided into **3** parts.
 
 ## Dataset parameters
 
+### Paths
+
 | Variable Name  | Explanation | Possible values |
 | ------------- | ------------- | ------------- |
+
+### Extensions
+
+Precises the extension of the input images with their ground truths.
+
+| Variable Name  | Explanation | Possible values |
+| ------------- | ------------- | ------------- |
+| ```ext_images``` | Extension of the input images |  ```.jpg``` or ```.png``` |
+| ```ext_segmentations``` | Extension of the associated segmentation masks |  ```.jpg``` or ```.png``` |
+| ```ext_depths``` | Extension of the depth maps |  ```.jpg``` or ```.png``` |
+
+### Splits
+
+It corresponds to the split proportion for each split (train, val and test). The sum of the 3 values needs to be equal to 1.
+
+| Variable Name  | Explanation | Possible values |
+| ------------- | ------------- | ------------- |
+| ```split_train``` | Split of the training set |  Any float > 0 and < 1 |
+| ```split_val``` | Split of the validation set |  Any float > 0 and < 1 |
+| ```split_test``` | Split of the testing set |  Any float > 0 and < 1 |
+
+### Transforms
+
+Describes the properties of the transformations that needs to be applied to the input and the ground truths.
+
+| Variable Name  | Explanation | Possible values |
+| ------------- | ------------- | ------------- |
+| ```resize``` | The value of resizing the input image | Any integer value |
+| ```p_flip``` | Probability of vertically flipping the input image | Any float > 0 and < 1  |
+| ```p_crop``` | Probability of randomly center cropping the input image | Any float > 0 and < 1 |
+| ```p_rot``` | Probability of randomly slightly rotating the input image | Any float > 0 and < 1 |
+
+### Classes
+
+In this section, you need to specify a dictionary containing the mapping between the colors and the corresponding classes. The background class is automatically created with ```"0"`` as the key and ```{"name": "background","color": [0,0,0]}```. You have to manually add new classes by explicitly noting the class name and the RGB color of your new class.
 
 ## Wandb parameters
 
