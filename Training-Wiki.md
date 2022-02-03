@@ -70,7 +70,7 @@ Describes the properties of the transformations that needs to be applied to the 
 
 ### Classes
 
-In this section, you need to specify a dictionary containing the mapping between the colors and the corresponding classes. The background class is automatically created with ```"0"`` as the key and ```{"name": "background","color": [0,0,0]}```. You have to manually add new classes by explicitly noting the class name and the RGB color of your new class.
+In this section, you need to specify a dictionary containing the mapping between the colors and the corresponding classes. The background class is automatically created with ```"0"``` as the key and ```{"name": "background","color": [0,0,0]}```. You have to manually add new classes by explicitly noting the class name and the RGB color of your new class.
 
 ## Wandb parameters
 
