@@ -36,6 +36,8 @@ Our config file is divided into **3** parts.
 
 | Variable Name  | Explanation | Possible values |
 | ------------- | ------------- | ------------- |
+| ```path_dataset``` | Folder where your datasets are located | path to a folder |
+| ```list_datasets``` | List of folders (in path_dataset) for each dataset to use in the training | Example: ["inria", "nyuv2] means that you have these 2 paths: path_dataset/inria and path_dataset/nyuv2, and in each of them, you have 3 folders: "depths", "images", and "segmentations", and each of these paths contains all images with extension as defined below. **!The corresponding images/depths/segmentations should have the same name in each directory!** |
 
 ### Extensions
 
