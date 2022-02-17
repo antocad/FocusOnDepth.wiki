@@ -28,7 +28,6 @@ Our config file is divided into **3** parts.
 | ```path_predicted_images``` | | |
 | ```seed```| Random seed for reproducibility | Any integer > 0 |
 | **USELESS**```patch_size``` | Patch size to use for the ViT backbone | Any supported patch size according to the backbone model you choose |
-| **USELESS**```nhead``` |  | |
 
 ## Dataset parameters
 
