@@ -1,4 +1,4 @@
-Welcome to the training wiki! Please carefully read the document to understand how to run a training using our code
+Welcome to the Config wiki! Please carefully read the document to understand how to run a training/test using our code
 
 Our config file is divided into **3** parts. 
 + **General**: That goes over the general parameters of the model and the training procedure
